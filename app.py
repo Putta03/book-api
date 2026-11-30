@@ -2,7 +2,6 @@ from flask import Flask, jsonify
 
 app = Flask(__name__)
 
-# Book details
 books = [
     {
         "id": 1,
@@ -18,13 +17,11 @@ books = [
     }
 ]
 
-# Get all books
 @app.route("/api/books")
 def get_books():
     return jsonify(books)
 
 
-# Home page
 @app.route("/")
 def home():
     return "Welcome to  Books API"
